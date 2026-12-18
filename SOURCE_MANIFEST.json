@@ -1,0 +1,1002 @@
+{
+  "format": 1,
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "bytes": 34523
+    },
+    {
+      "path": "NOTICE.md",
+      "sha256": "8d8e4bc3b61b1ec0fa6a313248c72ba18d978ba659f1808c92e11a9076b4ed5c",
+      "bytes": 778
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "sha256": "a3c0f11e1410741a12f695a033139140063fe2028b65c21d741664701cbcd5df",
+      "bytes": 2796
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "637ee6614056c498580f1f44c0e88c143acd0763b247ad1cd7a7a39671b7ff23",
+      "bytes": 853
+    },
+    {
+      "path": "SECURITY.md",
+      "sha256": "6cdf403f00998cb08a6fc101fbe9a59d187f1b08b3214486c0fac2655e0c852d",
+      "bytes": 769
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "e7a0dc77a194c3564fe1ae1366b4be3158e84a643d27ca3301ca02bf1335a450",
+      "bytes": 175
+    },
+    {
+      "path": "LICENSES/README.md",
+      "sha256": "d06441162d92db91148f2b295244e422045cc94d8223027ed86a8268f4c17ee0",
+      "bytes": 843
+    },
+    {
+      "path": "LICENSES/AGPL-3.0.txt",
+      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
+      "bytes": 34523
+    },
+    {
+      "path": "native/macos/Package.swift",
+      "sha256": "52ec053397538c9cf35abf804e05da46552bbafcfba3fac81f1ec9194a38d2b9",
+      "bytes": 337
+    },
+    {
+      "path": "native/macos/Branding/SecurePDF.icns",
+      "sha256": "720b9e62171c9c9bc41c7c97a6e3cf999ec80b8b01705d9495bac35e11cc7312",
+      "bytes": 1776397
+    },
+    {
+      "path": "native/macos/Branding/SecurePDF-Icon-Master.png",
+      "sha256": "46b62d1a29c89ab96baebc4960b1ea73ed9327f9a67de91e87a142eaba7362a7",
+      "bytes": 1559314
+    },
+    {
+      "path": "scripts/app_icon.py",
+      "sha256": "a815978040a0152bb1bca1d9e75b5aaf7a701fa1aa90e877f26b3859bebea213",
+      "bytes": 2030
+    },
+    {
+      "path": "scripts/build-dev.py",
+      "sha256": "ee266f960d478302dfbb0e34e52001b7f2e63542638907bf8003c857ee950bdc",
+      "bytes": 6632
+    },
+    {
+      "path": "scripts/build_files.py",
+      "sha256": "9055a8ecbf814b68a07fa3f9b7d0567806863a057754f2f144d6db19a16eb370",
+      "bytes": 3118
+    },
+    {
+      "path": "scripts/candidate_dmg.py",
+      "sha256": "c5dc7c94d7fe696af967ef6c83d2344de89f0f7410dd400d2c3f2ed0e99f84fa",
+      "bytes": 4900
+    },
+    {
+      "path": "scripts/distribution.py",
+      "sha256": "722df7b00102fc32671ca2e231482b0f59dc462067aa75ef0ac1cf2f246dbc9b",
+      "bytes": 6401
+    },
+    {
+      "path": "scripts/package-offline.py",
+      "sha256": "cee590a53f9a9aa2d5b13c8a5abb526ac99b77bdaefe8bae52c16a005af02edf",
+      "bytes": 11881
+    },
+    {
+      "path": "scripts/prepare-source-review.py",
+      "sha256": "ec95271b41b03dd5e812f08baf7d2e9e1f4a54132fd4baa2821dc8dd671966ef",
+      "bytes": 3353
+    },
+    {
+      "path": "scripts/prepare-github.py",
+      "sha256": "63195e8e51976511c4ee10ed4c30f52728ad33e22af593720a4175de7d01ad66",
+      "bytes": 5577
+    },
+    {
+      "path": "scripts/publication_safety.py",
+      "sha256": "df24fd0551b70f9e2d0966710b6e7df44c833bf445fbc85eae0aa60fe89b9056",
+      "bytes": 654
+    },
+    {
+      "path": "scripts/release-audit.py",
+      "sha256": "71ab22fa637554f148cbe36559a030477b7a496504b600ef033a55534153edf0",
+      "bytes": 8525
+    },
+    {
+      "path": "scripts/runtime-poc.py",
+      "sha256": "e99b478144fbdd0f57f2717497d39dd573bf5461020e27cd4b77918b0ec3841b",
+      "bytes": 9433
+    },
+    {
+      "path": "README.md",
+      "sha256": "ac6ee697ee78b881e2d8143060765a0187c75f5238f81e0f33ca2cee54fe8182",
+      "bytes": 2531
+    },
+    {
+      "path": "native/macos/Tests/SecurePDFTests/Fixtures/README.md",
+      "sha256": "cdc5d96069a5f8ef4807847526ff5e51a3871f0ea220eaa56a2efeabdecb0b6f",
+      "bytes": 220
+    },
+    {
+      "path": "native/macos/Tests/SecurePDFTests/PublicationSmokeTests.swift",
+      "sha256": "caedcd72f8703078baa0bbae857607aea4a2d848a94215695a99794d35d8f57f",
+      "bytes": 397
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/AssemblySheet.swift",
+      "sha256": "62cbaa35d7505528cf72770da67a4524807b450e91ba8a3d10e8b57435bb7374",
+      "bytes": 19843
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/BasicAnnotations.swift",
+      "sha256": "6ed167f8a13d2940e453c0fb279a1ce0b613e033d7f5bbae393170122b705ee0",
+      "bytes": 10475
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/CapabilityGuidanceViews.swift",
+      "sha256": "fcfc1cf6ed9967fa3e92909763f29343d1684bf11028a524bdab971fa745f292",
+      "bytes": 6365
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/CompressionSheet.swift",
+      "sha256": "8705124af80359a338d106cea60eecf3923443d8ebaedb5d2ec89027547eacec",
+      "bytes": 17019
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/CropBoxOutput.swift",
+      "sha256": "56bb6b5699a7e20e0aa5582ae3969dcad94c987ab460418b7be134e0140b4f03",
+      "bytes": 5810
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/CropPages.swift",
+      "sha256": "fa346c436bbf07af9b465a3a40d4c5ab7b9c538d6bf899b9ee54d54b86fe9b17",
+      "bytes": 13806
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/DOCXExportSheet.swift",
+      "sha256": "d4fe8fc2d97ba67b53c0c0fd2d17b2ef9598b09a6780170d1d5ae4cb92e08231",
+      "bytes": 8926
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/DocumentLifecycle.swift",
+      "sha256": "02c2e1b0be77d0ace73f722497404476a7d0754801587a6d11fc5bed1bdbbecf",
+      "bytes": 19311
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/DocumentResourcePolicy.swift",
+      "sha256": "3c302068f5a34f75b619b5bc7c5c42b7eb8b245b72b9b5ff9d6c2befb6a711ed",
+      "bytes": 4968
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/DocumentSession.swift",
+      "sha256": "f5234e312e31a4b460355f8fb6b992dab299a2f2c058d27460e95d8807e398f1",
+      "bytes": 106192
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/DocumentTabs.swift",
+      "sha256": "99b94e29dcf757b6be7f7855ebd130aefa73852d68dcf2c892d57759f5a28576",
+      "bytes": 11663
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/DocumentWindowPresentation.swift",
+      "sha256": "476ea34eef1ce632b33b9e6ccf80258accdf5452b55aaf458ba9f1e0e0b4c859",
+      "bytes": 9728
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/DraftRecovery.swift",
+      "sha256": "f0971b6700f7950f2c5084af1987007f668336de6d9d3bd10e2e9a20e9707ffb",
+      "bytes": 18458
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/DrawingAnnotation.swift",
+      "sha256": "94be290dba02dce32f6538ec2197ef2fb1009ea3352bfb3152717f51571c47db",
+      "bytes": 13726
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/DrawingInteraction.swift",
+      "sha256": "50ae99208ca98e8d09420f4daa5438c4044a98daff033e89fb75c8bf43c97fd8",
+      "bytes": 17401
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/DrawingToolbar.swift",
+      "sha256": "9638895864fcfc8a08e67c2d507ae8cc7e2636365d46b5badc7b8a78368d54e5",
+      "bytes": 3173
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/EditHistory.swift",
+      "sha256": "d91a92bbb2248fe048fc760024d51243e1b79b46aced0f07c4cd29d59c16fc33",
+      "bytes": 1476
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/EngineProtocol.swift",
+      "sha256": "925f7e3b6914da5b7dc267f48578bfacbf3dfc8c304dba77fa03e3e61fed3ea5",
+      "bytes": 12631
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/ExistingTextEdit.swift",
+      "sha256": "3fbfb014c04e617eefb6c17dfdad24308c065bcd68a9b3a8a4d3cb81e262a1e2",
+      "bytes": 24169
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/ExportCoordinator.swift",
+      "sha256": "aeb8d580b59fa800937b251625d5eaa8bdd6d0c10407c44e38a3c0d479b6e01e",
+      "bytes": 27111
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/ExportValidation.swift",
+      "sha256": "05535d97ad1131695470a3269385b866180d32a216089f63e6d01cdbc3fb3bbd",
+      "bytes": 8095
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/HelpCatalog.swift",
+      "sha256": "c39222493a89ee630396ad19a1ba56f6111df2f604f1bdc013e14cc0118afd74",
+      "bytes": 68439
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/HindiTextShaper.swift",
+      "sha256": "e2e53f93e102f65ae282fdbf9a7a7be433ada7419f350bd46c189b9c6d0c9f5f",
+      "bytes": 4472
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/ImageCreateSheet.swift",
+      "sha256": "26c77b5cfc7cd9e7f19bc660fff9999dc8234e9f78ebdc56cc5a89d0eb2a4b2a",
+      "bytes": 13985
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/ImagePDF.swift",
+      "sha256": "3e90706b20262b92b9d1b911b77f320e2c473994d5078d10a299fb5c9fb639a1",
+      "bytes": 12934
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/NativeDocumentToolbar.swift",
+      "sha256": "901956283a250899c3ec5b113232d08722aa786762da0351b0f03c0e6c29f027",
+      "bytes": 3884
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/NativePDFOutput.swift",
+      "sha256": "794b23d69fce0e61bfd56e2e84d4916aba5e05e1f24d5d2fe8937564acce8aea",
+      "bytes": 3480
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/NativePanels.swift",
+      "sha256": "ea9b82585082e4f64e4f89561181351752da96db8dcd86c773fd54b013c2a72a",
+      "bytes": 2576
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/NotePresentation.swift",
+      "sha256": "76927f3133563c6d390db3944f97a8b6c88b6c03c46a8204f462c85d019a82b5",
+      "bytes": 3822
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/OCREngine.swift",
+      "sha256": "91047ba5059a423313627fb06ab44f9d8625972e520d272a480ef549820d2a61",
+      "bytes": 11072
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/OCRSheet.swift",
+      "sha256": "adda379def379ff20efc422d6b91666fa3b31fee67e9bcfa5f0b2ddc0838c4c7",
+      "bytes": 7971
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/OfficeCreateSheet.swift",
+      "sha256": "fe661a57ca442dfc587844634037fccdb06c6a9631746ce5fa8e35c5e68c0832",
+      "bytes": 9435
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/OfficeFonts.swift",
+      "sha256": "ca4b52e3c8f35b1d3e8bc469f5fefa8c5834108fef93209a5e9a17de9e7bd4f5",
+      "bytes": 11152
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/OfficePDF.swift",
+      "sha256": "80d2e28e37aa9c08a538f8d0bb937fcfa2b0d48697abf9d1afcf955089a6acec",
+      "bytes": 10089
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/OfficeTextCompatibility.swift",
+      "sha256": "fe09f0e2a69fa3963500134da3d9df32473c37f7429d40aee1efadea0bd14852",
+      "bytes": 11215
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/OperationGuidance.swift",
+      "sha256": "4f4f63e8f3a09e149f810d1ee68a763842406491d9257e7df9eed169881007af",
+      "bytes": 12025
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PDFAssembly.swift",
+      "sha256": "4570b2e6d5d3e580ca5bbfbe67519da6b9adf321e3b6d5ff9844dc1d8e327519",
+      "bytes": 10219
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PDFCompression.swift",
+      "sha256": "79709a87be659126852385813e5f855a6c478e31dbc132ff0726949d8e92ca97",
+      "bytes": 12870
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PDFPageExport.swift",
+      "sha256": "f0cd4e9f6a102c26b44a9a254649a80fc381c4d95aa98e83923a1f34d4bd190f",
+      "bytes": 11250
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PDFSecurity.swift",
+      "sha256": "d2154279d12df3c3f747b707a404fa39065eb3615ca7b114852f8594b9b6d78f",
+      "bytes": 14340
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PDFToDOCX.swift",
+      "sha256": "e71862199587a725671764fb5a78ec9b06a9b043f4296eeb06727547160cb3f0",
+      "bytes": 12588
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PDFToXLSX.swift",
+      "sha256": "63637047e870af77b390d7a02021918177d2d277ac8fc38be991ca078e24f4c2",
+      "bytes": 8431
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PPTXExportSheet.swift",
+      "sha256": "311e76ec7a62c6eb35497241df88120220334617c7d4cb1bede08539e3865950",
+      "bytes": 8189
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PageActions.swift",
+      "sha256": "8d11809b631bf6408c8e80f0085157fad901a04ba1dbb078044833501ee38aba",
+      "bytes": 2965
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PageDecorations.swift",
+      "sha256": "c74902419dfaea749757737d25679750b6d7760e204eb4e985cfd4797907e2fb",
+      "bytes": 23811
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PageExportSheet.swift",
+      "sha256": "771457484c0c72cb89aadf53d2b40b431ef9d38a47797eef8ed8da617972475c",
+      "bytes": 8837
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PageExports.swift",
+      "sha256": "029563e62b63833364eb581a0989facd1189acdccf5d6ea3792a0ed77735c7fc",
+      "bytes": 11517
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PageManagement.swift",
+      "sha256": "6ecde837f4ef8232728cb684f32391bfda66ddf055182743180cc8dcd07b0e20",
+      "bytes": 2776
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PageReordering.swift",
+      "sha256": "f0f982af4e12643663b8481778c3bee3f291d90bef2a131bd3d485feda666c75",
+      "bytes": 2967
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PermanentRedaction.swift",
+      "sha256": "f693e9bbc3577844e72067c9c964add9757a023990c2f7d798b7a6558ef288ea",
+      "bytes": 14803
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PlacementAnnotation.swift",
+      "sha256": "3a94791f0a02b4f64303aba0d9e0a36c56684befa1f27c04e6240a406a9442b8",
+      "bytes": 16303
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PlacementTools.swift",
+      "sha256": "d867c77f2137743e08a823af4d1c73895ba9e1173c01cbd2657ca57837af4972",
+      "bytes": 12935
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PresentationMode.swift",
+      "sha256": "e07fa6687955f478a416b54ecbfc86b8434854817d67452305ba771a8efc669e",
+      "bytes": 15049
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/PrintCoordinator.swift",
+      "sha256": "99b87e4dc8965a6477241ad7be4b4125333a6d98522a066ef5cbe315003c70eb",
+      "bytes": 11454
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/RecoverySheet.swift",
+      "sha256": "66e4fe176cfe5fdd09ab491a0076f1db898973c158ae05e1649594bc173ad8fd",
+      "bytes": 6371
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/SafeHTML.swift",
+      "sha256": "508ae2b9c2ace5c7dcc8e80070d3c0ee79bc68589c8cb68c52f4ec13d06400a6",
+      "bytes": 15242
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/SecurePDFApp.swift",
+      "sha256": "d7febc2cf4a53f237f26862e05d956f9de48131a4ade13460486b8b6af6d3a88",
+      "bytes": 55317
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/SecurePDFHelp.swift",
+      "sha256": "599ea652295e111265a0cb154bde596a769c9f71cc4d82a1aed18c0d3a75ed28",
+      "bytes": 11351
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/SplitExtractSheet.swift",
+      "sha256": "b0e1bea60d8352c9406a4aab3927a38af42665f063766ee22409600e6b9e17a6",
+      "bytes": 11412
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/SplitPlan.swift",
+      "sha256": "09554b4335d97da414797820b77e541b8081a3b90d508d1e93c82203108fa1ff",
+      "bytes": 3602
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/TabResume.swift",
+      "sha256": "96aa012f5673f1867c08bd286a5c098842464f2dc5ca4ec341dd5905438c06a7",
+      "bytes": 6636
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/TargetCompression.swift",
+      "sha256": "accb464a35da8b181eb3b719e23988600c4d4a1feb3a42789f2e4c1c13f4513c",
+      "bytes": 5975
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/TextCreateSheet.swift",
+      "sha256": "12a061429050f880ce10bfd276050dd4d86bac834d8395d125d66b4f8da96aa8",
+      "bytes": 10818
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/TextEditingCapability.swift",
+      "sha256": "1033b3d3cff543270b8e0ca87be0a847f848a12736c420e52adf7407b39bf908",
+      "bytes": 4313
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/TextEditingInteraction.swift",
+      "sha256": "cc72e7794c3d3e32e25cc837352f7e9eed7f275aa7c3b82fceae442460e5068d",
+      "bytes": 7530
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/TextMarkupAppearance.swift",
+      "sha256": "863dc383fd13431a980c4731fac32d8e2d1cc936aabb46d262aabcec245e5866",
+      "bytes": 19221
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/TextPDF.swift",
+      "sha256": "511b3c5b81b0fa5ff60d81a32a1f8290ac73bce40d039f08dfa22901f6be854d",
+      "bytes": 20807
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/ThumbnailSidebar.swift",
+      "sha256": "17cd2f3007593fd7aa05120f7de23d31524953edf5b010a669409c65dfc52c32",
+      "bytes": 38881
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/WorkspaceChrome.swift",
+      "sha256": "a114af2a4ca271e5b8f1cd6f7253c37fbea60b45241c7ee9a0fce65d1d3498ca",
+      "bytes": 3461
+    },
+    {
+      "path": "native/macos/Sources/SecurePDF/XLSXExportSheet.swift",
+      "sha256": "10d0042f0112b18d5ccbb45abc85e88f767e2328c335db75e9a67efdd3b60645",
+      "bytes": 13340
+    },
+    {
+      "path": "engine/annotation_preservation.py",
+      "sha256": "5eca2457cae32a50122670d79301a3072a7d39073b6ca02816b1e9d22c10fec8",
+      "bytes": 13916
+    },
+    {
+      "path": "engine/compression_worker.py",
+      "sha256": "f21781a3a223aae4fe77f2910e82c0cfc2db8a876b7ea1b06ef9ea2ae52d62df",
+      "bytes": 20496
+    },
+    {
+      "path": "engine/docx_worker.py",
+      "sha256": "3c8c2e9fd6ae45bcd7eed84bfc8c01f011f9899c3cefefdbe74a30db42b85e57",
+      "bytes": 9013
+    },
+    {
+      "path": "engine/existing_text.py",
+      "sha256": "f2c0bcfa8080c149c7f3a6778af22da297fc2b506e390621f0d58ab87aa75385",
+      "bytes": 13900
+    },
+    {
+      "path": "engine/font_glyph_bounds.py",
+      "sha256": "c1d9b6685c1eb1339b3109c6e1df5440f3f0f3facf0af11f2f4b76f0829bf5e9",
+      "bytes": 3546
+    },
+    {
+      "path": "engine/inspect.mjs",
+      "sha256": "0e9627baf9426308cd8b8c464a1713ad355c4e0c9da9de9082fcd1c85e74799e",
+      "bytes": 503
+    },
+    {
+      "path": "engine/mixed_text_runs.py",
+      "sha256": "1208661d009e63d00ce50e21db6f8b0d4935da0a464d402efe0c32474299f948",
+      "bytes": 5985
+    },
+    {
+      "path": "engine/ocr_worker.py",
+      "sha256": "d1515f1e4169baf40d9ce651d70cd33c4c57bdd89d886a46058f8a84bebe3efa",
+      "bytes": 9321
+    },
+    {
+      "path": "engine/office_worker.py",
+      "sha256": "62f24ed9b701ae3ab22a6d0a9f1ccf76c46eb3eb5df95bd878f78503d1163b8f",
+      "bytes": 24104
+    },
+    {
+      "path": "engine/page_fidelity.py",
+      "sha256": "f9474d76197e31036e9d4b9a933396bf8ce742f70bc58275986544f02107a7ec",
+      "bytes": 5881
+    },
+    {
+      "path": "engine/pdf2docx_trial.py",
+      "sha256": "af3024a668e2a458bc10dd9770ac43abf2c2099497536936127cf346010549b6",
+      "bytes": 357
+    },
+    {
+      "path": "engine/pdf_pptx.py",
+      "sha256": "5ecc589c805ede90dacad8b32ecf6388eb8b92b6a2135c1210d8b623a800593a",
+      "bytes": 8637
+    },
+    {
+      "path": "engine/pdf_worker.py",
+      "sha256": "37a5271cbeee297fbf52bc7730247a4d092bcb09495b7e4292153cd5e3f92719",
+      "bytes": 14806
+    },
+    {
+      "path": "engine/pdf_xlsx.py",
+      "sha256": "e1a4681a1872490106f4e1f2763b7b1c4e3976cdbb7c585776338e36adc04961",
+      "bytes": 21578
+    },
+    {
+      "path": "engine/pdfengine_docx_entry.mjs",
+      "sha256": "b2e189ef1ba1e496691b0b3c101aa6d22a003f8ddca2540975d0a4cd9d5f4be2",
+      "bytes": 972
+    },
+    {
+      "path": "engine/positioned_text.py",
+      "sha256": "4c76702219ab360b222562845703274b8a4a73fc7becdeff4a8194c5c63491d5",
+      "bytes": 33571
+    },
+    {
+      "path": "engine/redaction_worker.py",
+      "sha256": "6096966ff721f8b62328ba72915fffe06155edc091ee1ba4a99bbd8284d54445",
+      "bytes": 10987
+    },
+    {
+      "path": "engine/security_worker.py",
+      "sha256": "4923325fdd1e7608e7ec83f8c9c618619567d75bc36cfae1b3bf578473521f13",
+      "bytes": 7039
+    },
+    {
+      "path": "engine/shaped_text.py",
+      "sha256": "6403d6528a2691766b5108f3e3b21f01728ca36e47fbc7b8fbd54c681a80f44a",
+      "bytes": 9353
+    },
+    {
+      "path": "engine/text_edit_space.py",
+      "sha256": "ddbd29d2394fe9bbf3cc979a59a3ef5b0724cd6baef88c54f51cd1ad65f1f1a5",
+      "bytes": 9431
+    },
+    {
+      "path": "engine/vendor/PYPDF_MANIFEST.json",
+      "sha256": "c2b7cfc3674b15a15965191e5bd83c067b066202452f1e0b69a5c5e55600cc5d",
+      "bytes": 5671
+    },
+    {
+      "path": "engine/vendor/files.mjs",
+      "sha256": "56d080cda8f6ff334a7cecc0443e05ddc39a5d86bb01501676da2af71985158c",
+      "bytes": 3366
+    },
+    {
+      "path": "engine/vendor/pdf-validator.mjs",
+      "sha256": "c69d4580c1722985b5c969abf38418f47d1e71e7a2a29b7a073bf3f2614c61a9",
+      "bytes": 4702
+    },
+    {
+      "path": "engine/vendor/process-control.mjs",
+      "sha256": "e3251534702432796ff68ab22cac40c1d4077380834559924a5576846acaf558",
+      "bytes": 3470
+    },
+    {
+      "path": "engine/vendor/pypdf/LICENSE",
+      "sha256": "a97ac230e5f33ef10a5367a850eb01f91f1a0b064e34742c7794d2294557f524",
+      "bytes": 1605
+    },
+    {
+      "path": "engine/vendor/pypdf/__init__.py",
+      "sha256": "612ff566b4378c13c7b1180cb2da89ac0b6cde5500a63fe530e30ae6a88b1b9c",
+      "bytes": 1283
+    },
+    {
+      "path": "engine/vendor/pypdf/_cmap.py",
+      "sha256": "0b8eea205808d522a7e4bad3e222b39c6964752b58a3a3b7259904292ee09241",
+      "bytes": 12572
+    },
+    {
+      "path": "engine/vendor/pypdf/_codecs/__init__.py",
+      "sha256": "035d44440b70b56ae91953b34d296b0b56b74fd1c29562c1591c067b7fcf7eed",
+      "bytes": 1373
+    },
+    {
+      "path": "engine/vendor/pypdf/_codecs/_codecs.py",
+      "sha256": "e3aa11649c92c06c42269d648c87abee3b3f4d84a38f81acda2d9471edeff9e1",
+      "bytes": 10555
+    },
+    {
+      "path": "engine/vendor/pypdf/_codecs/adobe_glyphs.py",
+      "sha256": "b7770314f0eac08cf5c3d07481d5738dd73c7842bd02e4639397fb95a130fdf6",
+      "bytes": 447213
+    },
+    {
+      "path": "engine/vendor/pypdf/_codecs/core_font_metrics.py",
+      "sha256": "14b3d66d3678871790597820d63a397b8a972821642846397bce54d9b2c533a9",
+      "bytes": 114968
+    },
+    {
+      "path": "engine/vendor/pypdf/_codecs/pdfdoc.py",
+      "sha256": "c5f4af30562cbf1b9a490d14bbdbd90ca681d16bbce61d6e0a20758bdac07145",
+      "bytes": 4269
+    },
+    {
+      "path": "engine/vendor/pypdf/_codecs/std.py",
+      "sha256": "0f240cb84a40184a52f6ecb58d67f87278fe92a4a13ce0228f9b08ed0d580fc1",
+      "bytes": 2630
+    },
+    {
+      "path": "engine/vendor/pypdf/_codecs/symbol.py",
+      "sha256": "9c86864089615822623cc1ebc149661871fefdf397c842af82e466b8a5dc1809",
+      "bytes": 3734
+    },
+    {
+      "path": "engine/vendor/pypdf/_codecs/zapfding.py",
+      "sha256": "3d0c63c510bad7a778d711777b15713f55bc9cce10ad97e33b7966b4bc6913fb",
+      "bytes": 3742
+    },
+    {
+      "path": "engine/vendor/pypdf/_crypt_providers/__init__.py",
+      "sha256": "2b767a02e5e15d579780b7adf93ba4ab682df47eba3a076ea6cbf1212d429a42",
+      "bytes": 3054
+    },
+    {
+      "path": "engine/vendor/pypdf/_crypt_providers/_base.py",
+      "sha256": "fdfe77323eaf8af84464c438bcdc4de46d083a0158fa7e7f95e91ed1cfea88d5",
+      "bytes": 1711
+    },
+    {
+      "path": "engine/vendor/pypdf/_crypt_providers/_cryptography.py",
+      "sha256": "f733a4933312b17e1a974454934a8cd1d29f7dc1e47b8c1f9845caf64c28450f",
+      "bytes": 4460
+    },
+    {
+      "path": "engine/vendor/pypdf/_crypt_providers/_fallback.py",
+      "sha256": "bec628a30475602015feaf87add21986451cac26fa1ef44134c626d3742d094f",
+      "bytes": 3334
+    },
+    {
+      "path": "engine/vendor/pypdf/_crypt_providers/_pycryptodome.py",
+      "sha256": "bb8bed2e8ecdbfa02a6513671f5a0d3425af4d86a8c1f4957febe5916def4fab",
+      "bytes": 3280
+    },
+    {
+      "path": "engine/vendor/pypdf/_doc_common.py",
+      "sha256": "54a5f4cd06ba5f658a9ed175b9c6224134b3dcf9f98ab11fc4da1f36e02a262e",
+      "bytes": 54398
+    },
+    {
+      "path": "engine/vendor/pypdf/_encryption.py",
+      "sha256": "319f3e012455b473ceb9c51df87f4a45f94eab902f88f14f8e5769901540a1ce",
+      "bytes": 49546
+    },
+    {
+      "path": "engine/vendor/pypdf/_font.py",
+      "sha256": "50ad53071d7979e53daa4661bf38a0e1823eb6365382007eca20b414b73767bb",
+      "bytes": 14256
+    },
+    {
+      "path": "engine/vendor/pypdf/_page.py",
+      "sha256": "f93c459a77c433dbd2541e94d1fdfa599e486ca5fe3e3efe9348eaf94552639c",
+      "bytes": 90193
+    },
+    {
+      "path": "engine/vendor/pypdf/_page_labels.py",
+      "sha256": "bfa0a9bba3495c2f5143f05e19d866d39695f19eb3c623d1367eaa129d41b951",
+      "bytes": 8626
+    },
+    {
+      "path": "engine/vendor/pypdf/_protocols.py",
+      "sha256": "eeacfdd8b55d3eb6244a97543e9029f54e065b98f13414df55ca545b052110ea",
+      "bytes": 2123
+    },
+    {
+      "path": "engine/vendor/pypdf/_reader.py",
+      "sha256": "9aaa6780e62c061509f0d3b658dbdac185404fecadac01f7f9d35ac009ce2024",
+      "bytes": 57708
+    },
+    {
+      "path": "engine/vendor/pypdf/_text_extraction/__init__.py",
+      "sha256": "6b7677deb4154e230a1adc2deff6df5e53e8b1b493f2bcc42e8367b74e77fd0c",
+      "bytes": 8515
+    },
+    {
+      "path": "engine/vendor/pypdf/_text_extraction/_layout_mode/__init__.py",
+      "sha256": "454408c22530ce778db5c9639d533a8e445a7a6ea980fee6383dbe3019ada6fc",
+      "bytes": 340
+    },
+    {
+      "path": "engine/vendor/pypdf/_text_extraction/_layout_mode/_fixed_width_page.py",
+      "sha256": "789bde0dbc8ca281bdef4a893a13394706fd668cb2243ca7cd6a55f5aec84b6d",
+      "bytes": 15370
+    },
+    {
+      "path": "engine/vendor/pypdf/_text_extraction/_layout_mode/_text_state_manager.py",
+      "sha256": "5d5ac88de4dde6349d31ec41431b34b4be48e5150e8ad4663759842ce70a626e",
+      "bytes": 8221
+    },
+    {
+      "path": "engine/vendor/pypdf/_text_extraction/_layout_mode/_text_state_params.py",
+      "sha256": "872c3aa670bcba9064a055542772c7f21048207acdc22a9aa9c632cc8232afa6",
+      "bytes": 5481
+    },
+    {
+      "path": "engine/vendor/pypdf/_text_extraction/_text_extractor.py",
+      "sha256": "b54a9bbc2ebd305706406501b7f63caeab1535ffbcb0c171003c8a9da8b4a232",
+      "bytes": 14388
+    },
+    {
+      "path": "engine/vendor/pypdf/_utils.py",
+      "sha256": "2df8188c0ad153b97d19201bb681b3bbdbd507e7243e2d657b4eb543a7072656",
+      "bytes": 20814
+    },
+    {
+      "path": "engine/vendor/pypdf/_version.py",
+      "sha256": "2416f2ebd53fb332339ad719e9569c95eedc0157bb9e1573ee0205d0d07716aa",
+      "bytes": 23
+    },
+    {
+      "path": "engine/vendor/pypdf/_writer.py",
+      "sha256": "1819e02d0b0bcd9c1fa483dc5c22e2a7849be22c93474c33c235dd6dd076a4e3",
+      "bytes": 131834
+    },
+    {
+      "path": "engine/vendor/pypdf/annotations/__init__.py",
+      "sha256": "7f693ffa3027dfd082076ecac50fdef771a29e7ce40076d49e749e1899758f21",
+      "bytes": 990
+    },
+    {
+      "path": "engine/vendor/pypdf/annotations/_base.py",
+      "sha256": "79ea1cf6fdb0d798c05212978f8f25d5b07ae98801815fb6bf92085091febf0b",
+      "bytes": 961
+    },
+    {
+      "path": "engine/vendor/pypdf/annotations/_markup_annotations.py",
+      "sha256": "b162a1181086ed7f688c0bc4691304a093fe7d8e8572b94574e9ad79f219066d",
+      "bytes": 11862
+    },
+    {
+      "path": "engine/vendor/pypdf/annotations/_non_markup_annotations.py",
+      "sha256": "676214bdc08e713729261497adec7ff6b8983360fae17c4543fbda735d013515",
+      "bytes": 3649
+    },
+    {
+      "path": "engine/vendor/pypdf/constants.py",
+      "sha256": "9f672ef873a6a16e7feb14165442a8e36ad2249d0ff7484bd6cf33fa9174a1cb",
+      "bytes": 23634
+    },
+    {
+      "path": "engine/vendor/pypdf/errors.py",
+      "sha256": "070d56f61c4eb03830ab053a628436974f89894c93aba979423542afe5b81850",
+      "bytes": 1947
+    },
+    {
+      "path": "engine/vendor/pypdf/filters.py",
+      "sha256": "237c2d528bdaeccdd68233730b2a74ac634854a9899a34bcebc8d8af5c0b347f",
+      "bytes": 30420
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/__init__.py",
+      "sha256": "56ba9d61fb5010278f0d4dab5d532012a45a60547ccce57f7ef260a35f71feec",
+      "bytes": 3468
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/_appearance_stream.py",
+      "sha256": "31c0cbd2070a34df4d5cd53a64fc60b7b398a25dbe168356615980c20030e0f3",
+      "bytes": 26834
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/_base.py",
+      "sha256": "f488de45b70b1eb73f94b1947d564c8ee83ca3eb7af17ece35295f9c32a73e64",
+      "bytes": 32755
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/_data_structures.py",
+      "sha256": "35f76eb49aa9f253fb1cd3e5eb9e3875b80f9bbc2616c755e376bde054e7b782",
+      "bytes": 65869
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/_files.py",
+      "sha256": "36d4a4468e890608ac8b840ecab56778ef3dd5ba15b2e636e614708a3e97f510",
+      "bytes": 16238
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/_fit.py",
+      "sha256": "5ff8800c98f5618e0f512b52eeb1560b6c51d8b5154af2ad500932d001402033",
+      "bytes": 5515
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/_image_inline.py",
+      "sha256": "2a5000fd91a2446ce368f1b74af6eda8619e36a6d065517e515536302f2efd28",
+      "bytes": 12819
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/_image_xobject.py",
+      "sha256": "7f560334bae2f927a5faaa72ca75c0ee7c7e662493a8061433ce9338414883af",
+      "bytes": 21965
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/_link.py",
+      "sha256": "b4da99d86616c6a80566c948d032d97a85e59ed6b182c1c2f1791615f496c781",
+      "bytes": 5929
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/_outline.py",
+      "sha256": "a8a6cc5f8d8e59faa7a2922213a054cba12f7532c67b766d8da89637ce49a5a6",
+      "bytes": 1094
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/_rectangle.py",
+      "sha256": "94ea927c58af43180137d2d4f5aa87a313c7f1a08f4c350d81166c34451de9f7",
+      "bytes": 3785
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/_utils.py",
+      "sha256": "bd30c07ac7c6f9c24d0ca8a5cff91b805a1d0084f37797a3a695871a3bc2a279",
+      "bytes": 7258
+    },
+    {
+      "path": "engine/vendor/pypdf/generic/_viewerpref.py",
+      "sha256": "b6a5445a6bddfc359316848ca51393b25d528a338d9ef71267e8d74e8fdc8cea",
+      "bytes": 6774
+    },
+    {
+      "path": "engine/vendor/pypdf/pagerange.py",
+      "sha256": "d9bb76d634199bef5aab66d57f74d7b87f3fc06571edbf53e94acc1570842614",
+      "bytes": 7108
+    },
+    {
+      "path": "engine/vendor/pypdf/papersizes.py",
+      "sha256": "e93cf9b1f34dff724e51aa58f3753e95a928867a57600d2148440d98e54b14bf",
+      "bytes": 1413
+    },
+    {
+      "path": "engine/vendor/pypdf/py.typed",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "engine/vendor/pypdf/types.py",
+      "sha256": "b09ef01f393b111fc227b90ffacf2ef5ac459e40979c5a6bf27cdc8f50314dab",
+      "bytes": 1915
+    },
+    {
+      "path": "engine/vendor/pypdf/xmp.py",
+      "sha256": "00289e95b3fb680b03cb67e67b8a3d61de32ec7e0a7c46d4337494c4c97c8c8e",
+      "bytes": 30239
+    },
+    {
+      "path": "engine/worker.py",
+      "sha256": "8685d4336f552a45956ed4cdd1a7fde7b64931fda8d9b5dcf9fb2a14a6b069c8",
+      "bytes": 5186
+    },
+    {
+      "path": "engine/xlsx_package.py",
+      "sha256": "1496648ff7b48271f8edaa386f28d9a7c1cd33c2f3cede0cfc218704dca393c1",
+      "bytes": 17735
+    },
+    {
+      "path": "engine/xlsx_worker.py",
+      "sha256": "a594accdd0e04297c6c1a66f0b02c3d850710a56c3e738efbc0b3215226900e8",
+      "bytes": 3336
+    },
+    {
+      "path": "scripts/tests/test_build_files.py",
+      "sha256": "bd9ec872ab1183f5347c4c78740d293c078a2fc68c79d81568d356fae1c4a2b4",
+      "bytes": 1631
+    },
+    {
+      "path": "scripts/tests/test_development_bundle.py",
+      "sha256": "f5d85086fed52ae7a2f2560aec2883c88315051ddec1f3728163de08f771c6e8",
+      "bytes": 2602
+    },
+    {
+      "path": "scripts/tests/test_distribution.py",
+      "sha256": "6270ca77bc3d23948c88c567fd1ca0fed68f1ead654ca933a4a331b5e9a130e1",
+      "bytes": 4337
+    },
+    {
+      "path": "scripts/tests/test_package_offline.py",
+      "sha256": "56e2f12b1e5c729b3f7012df7034e52279d28c8a959f62507320d6717cd652a2",
+      "bytes": 1164
+    },
+    {
+      "path": "scripts/tests/test_publication_safety.py",
+      "sha256": "6611cc31f7c45634769b273c50553c14e42e1c67b21a75c195261362b9e5f189",
+      "bytes": 3008
+    },
+    {
+      "path": "scripts/tests/test_release_audit.py",
+      "sha256": "1688a8af449b557d0d0f20b1d67e4bafcbf5824ccd5ff27fafaba08f7c4b2fc5",
+      "bytes": 3077
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "sha256": "257de40cf8656663a51822cf594d3de442eab14c85580bacadce31fea05002d2",
+      "bytes": 448
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "sha256": "6abd3a02e51d885cb2bc540c65edde3d44e242296339889ae5b14e51efad93d3",
+      "bytes": 212
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "sha256": "23e293acba7f017fc371f2421c097ded9f7cd5556f040ef512ca19016d0ed1e2",
+      "bytes": 234
+    },
+    {
+      "path": ".github/workflow-templates/source-checks.yml",
+      "sha256": "c03e3dba0b85513ad42e994d9e51f8b8fbb1fed6baaef76363217990f5b3427e",
+      "bytes": 569
+    },
+    {
+      "path": "docs/open-source/BUILD.md",
+      "sha256": "ee95879feefe9fe38d1f42f51b3967cebdfe9a23d75cc75fc292e09d8312586d",
+      "bytes": 3079
+    },
+    {
+      "path": "docs/open-source/COMPONENT_SOURCE_LEDGER.json",
+      "sha256": "fd2da4da40d7157b35caa560a28e655100fd9b7fe611d19105d77160a841ad97",
+      "bytes": 269729
+    },
+    {
+      "path": "docs/open-source/GITHUB_HANDOFF.md",
+      "sha256": "f80eb05ade2464528f44801dfa9d41af956f9844b5c2bbf48a2b66fc36d8d464",
+      "bytes": 1408
+    },
+    {
+      "path": "docs/open-source/LOCAL_RESULTS.md",
+      "sha256": "baf4d71a2f0c509f31e7d43553e2dc64e2b7e3ca776e7a2e97c33e66e1a79dd1",
+      "bytes": 2949
+    },
+    {
+      "path": "docs/open-source/READINESS.md",
+      "sha256": "39f68d8f9a06b825b6bf062bd09c63f9d5fa19f66be179a0025df29085e3b1f9",
+      "bytes": 3413
+    },
+    {
+      "path": "docs/open-source/runtime-versions.txt",
+      "sha256": "400f2eeed56d27f392762a9dc4c2e42c119e128ea6a7c26eefb75beb4a33a0f8",
+      "bytes": 426
+    },
+    {
+      "path": "LICENSES/third-party/embedpdf-LICENSE.pdfium.txt",
+      "sha256": "b033ffb8fc19c23ca81f7e98019ab658cc6f4cf14587c7c6a2a67fb0f6ac0f5a",
+      "bytes": 12880
+    },
+    {
+      "path": "LICENSES/third-party/embedpdf-LICENSE.txt",
+      "sha256": "f5031b66adba8ef5ef57666deff980a7f2ccff5c8a8c22a8117e854d2b8dfcd3",
+      "bytes": 1075
+    },
+    {
+      "path": "LICENSES/third-party/pypdf-BSD-3-Clause.txt",
+      "sha256": "a97ac230e5f33ef10a5367a850eb01f91f1a0b064e34742c7794d2294557f524",
+      "bytes": 1605
+    }
+  ],
+  "published": false,
+  "scope": "Source preview. No private PDFs, historical docs, test outputs or binaries.",
+  "limitations": [
+    "Full development tests and fixtures excluded",
+    "External pdfengine source and bundled runtimes require separate source review",
+    "GitHub workflow supplied as an inactive template because publishing token has no workflow scope"
+  ]
+}

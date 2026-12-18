@@ -1,0 +1,1 @@
+This source preview contains no user PDFs. Only runtime-independent publication smoke tests are included. The development corpus and full application qualification results require separately reviewed synthetic fixtures.
