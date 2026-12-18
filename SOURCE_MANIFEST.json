@@ -8,8 +8,8 @@
     },
     {
       "path": "NOTICE.md",
-      "sha256": "8d8e4bc3b61b1ec0fa6a313248c72ba18d978ba659f1808c92e11a9076b4ed5c",
-      "bytes": 778
+      "sha256": "770bb66add2efa92956ef7f3a8fb71992b28b91fdc42f3e24f747000787f8c7b",
+      "bytes": 833
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -113,8 +113,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "ac6ee697ee78b881e2d8143060765a0187c75f5238f81e0f33ca2cee54fe8182",
-      "bytes": 2531
+      "sha256": "2ef4369838635575cb13c94925463ffbecad474c3544e698602e3fe03ae58f1c",
+      "bytes": 2576
     },
     {
       "path": "native/macos/Tests/SecurePDFTests/Fixtures/README.md",
@@ -958,18 +958,18 @@
     },
     {
       "path": "docs/open-source/GITHUB_HANDOFF.md",
-      "sha256": "f80eb05ade2464528f44801dfa9d41af956f9844b5c2bbf48a2b66fc36d8d464",
-      "bytes": 1408
+      "sha256": "b60d8116910065f5e9dc53b52d0b459c32874f7c4a57e31a484f4ea8c488042d",
+      "bytes": 1517
     },
     {
       "path": "docs/open-source/LOCAL_RESULTS.md",
-      "sha256": "baf4d71a2f0c509f31e7d43553e2dc64e2b7e3ca776e7a2e97c33e66e1a79dd1",
-      "bytes": 2949
+      "sha256": "9e8d7b147d167238bad05b4fa4e3fc077d42254c4bdd8fc171922b97fdb6ee40",
+      "bytes": 3019
     },
     {
       "path": "docs/open-source/READINESS.md",
-      "sha256": "39f68d8f9a06b825b6bf062bd09c63f9d5fa19f66be179a0025df29085e3b1f9",
-      "bytes": 3413
+      "sha256": "bb1dc91a2ddbe4b193c47470a66844a6c88fffe4dd8fbd111133760de4a264b3",
+      "bytes": 3508
     },
     {
       "path": "docs/open-source/runtime-versions.txt",

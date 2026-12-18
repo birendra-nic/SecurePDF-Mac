@@ -20,7 +20,7 @@ For the current packaging recipe, read [build requirements](docs/open-source/BUI
 
 ## License and release status
 
-SecurePDF original code uses [AGPL-3.0-or-later](LICENSE). See [scope](NOTICE.md), [third-party notices](THIRD_PARTY_NOTICES.md) and [release readiness](docs/open-source/READINESS.md). Dependencies keep their licenses. Complete runtime sources, artifact correspondence and author attribution remain release gates. No public binary release or notarized installer is certified by this preview.
+SecurePDF original code uses [AGPL-3.0-or-later](LICENSE). See [scope](NOTICE.md), [third-party notices](THIRD_PARTY_NOTICES.md) and [release readiness](docs/open-source/READINESS.md). Dependencies keep their licenses. Complete runtime sources and binary artifact correspondence remain release gates. Original-code copyright is attributed to Birendra Prasad. No public binary release or notarized installer is certified by this preview.
 
 Use [contribution guidance](CONTRIBUTING.md) and [security reporting guidance](SECURITY.md). Do not upload private documents to issues.
 

@@ -1,6 +1,6 @@
 # Local publication qualification
 
-The source-only preview includes original Swift and adapter source, pypdf with its retained license, build and packaging scripts, 21 script tests, one native smoke test, GitHub templates, a read-only workflow and curated documentation. Full development tests and PDFs are excluded, and Package.swift is retained unchanged. The app/engine source bytes are copied unchanged. AGPL-3.0-or-later was chosen by the owner, who requested attribution to Birendra Prasad. Public GitHub username birendra-nic was verified through the connected account. No private account email is included.
+The source-only preview includes original Swift and adapter source, pypdf with its retained license, build and packaging scripts, 21 script tests, one native smoke test, GitHub templates, a read-only CI template and curated documentation. Full development tests and PDFs are excluded, and Package.swift is retained unchanged. The app/engine source bytes are copied unchanged. AGPL-3.0-or-later was chosen by the owner, who requested attribution to Birendra Prasad. Public GitHub username birendra-nic was verified through the connected account. No private account email is included.
 
 ## Executed checks
 
@@ -15,7 +15,7 @@ The source-only preview includes original Swift and adapter source, pypdf with i
 
 The runtime ledger lists unresolved matching-source and licensing work for the shipped binary, including third-party native/model/font inputs and the optional external workspace. No root license choice automatically resolves those obligations. Source preview and binary publication are distinct decisions.
 
-The repository name and visibility need owner authorization before remote creation. No Git initialization, commits, uploads or remote changes were made. The generated workflow has no release upload or signing secrets.
+After local qualification, the owner authorized birendra-nic/SecurePDF-Mac as a public source repository. A separate upload tree was initialized, committed and pushed. The private development workspace was not imported. The generated workflow has no release upload or signing secrets.
 
 ## Reproduce
 
