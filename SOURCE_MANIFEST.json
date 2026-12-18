@@ -408,8 +408,8 @@
     },
     {
       "path": "native/macos/Sources/SecurePDF/SecurePDFApp.swift",
-      "sha256": "d7febc2cf4a53f237f26862e05d956f9de48131a4ade13460486b8b6af6d3a88",
-      "bytes": 55317
+      "sha256": "1a9ef526b7bcdd3d6b4515c85381a9e7b772c32dc4bdd598d882094f395c79b1",
+      "bytes": 55465
     },
     {
       "path": "native/macos/Sources/SecurePDF/SecurePDFHelp.swift",
@@ -943,8 +943,8 @@
     },
     {
       "path": ".github/workflows/source-checks.yml",
-      "sha256": "e7a1e5101b6e17aeb1cb6dac67804ff86148bb68417e51ba4cd51c377c6c8fe1",
-      "bytes": 622
+      "sha256": "408602267b92b305c019791e1d8c23ad7ae9c36b58c89323316981948e10fd2b",
+      "bytes": 631
     },
     {
       "path": "docs/open-source/BUILD.md",

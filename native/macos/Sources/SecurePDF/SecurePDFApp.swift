@@ -871,17 +871,25 @@ private struct WorkspaceCommands: Commands {
                         .disabled(session.document == nil || session.interactionBlocked)
                 }
             }
-            CommandGroup(replacing: .saveItem) {
-                Button("Save") { session.save() }.keyboardShortcut("s").disabled(!session.canSaveCopy)
-                Button("Save As…") { session.save() }.keyboardShortcut("s", modifiers: [.command, .shift])
-                    .disabled(!session.canSaveCopy)
-                Divider()
-                Menu("Export") { WorkspaceExportCommands(session: session) }.disabled(!session.canExportFormats)
-            }
-            CommandGroup(replacing: .printItem) {
-                Button("Page Setup…", action: session.beginPageSetup).disabled(!session.canPrintFromMenu)
-                Button("Print…", action: session.beginPrint).keyboardShortcut("p").disabled(!session.canPrintFromMenu)
-            }
+            DocumentOutputCommands(session: session)
+    }
+}
+
+private struct DocumentOutputCommands: Commands {
+    @ObservedObject var session: DocumentSession
+
+    var body: some Commands {
+        CommandGroup(replacing: .saveItem) {
+            Button("Save") { session.save() }.keyboardShortcut("s").disabled(!session.canSaveCopy)
+            Button("Save As…") { session.save() }.keyboardShortcut("s", modifiers: [.command, .shift])
+                .disabled(!session.canSaveCopy)
+            Divider()
+            Menu("Export") { WorkspaceExportCommands(session: session) }.disabled(!session.canExportFormats)
+        }
+        CommandGroup(replacing: .printItem) {
+            Button("Page Setup…", action: session.beginPageSetup).disabled(!session.canPrintFromMenu)
+            Button("Print…", action: session.beginPrint).keyboardShortcut("p").disabled(!session.canPrintFromMenu)
+        }
     }
 }
 
