@@ -1,6 +1,6 @@
 # Local publication qualification
 
-The source-only preview includes original Swift and adapter source, pypdf with its retained license, build and packaging scripts, 21 script tests, one native smoke test, GitHub templates, a read-only CI template and curated documentation. Full development tests and PDFs are excluded, and Package.swift is retained unchanged. The app/engine source bytes are copied unchanged. AGPL-3.0-or-later was chosen by the owner, who requested attribution to Birendra Prasad. Public GitHub username birendra-nic was verified through the connected account. No private account email is included.
+The source-only preview includes original Swift and adapter source, pypdf with its retained license, build and packaging scripts, 21 script tests, one native smoke test, GitHub templates, a read-only CI workflow and curated documentation. Full development tests and PDFs are excluded, and Package.swift is retained unchanged. The app/engine source bytes are copied unchanged. AGPL-3.0-or-later was chosen by the owner, who requested attribution to Birendra Prasad. Public GitHub username birendra-nic was verified through the connected account. No private account email is included.
 
 ## Executed checks
 
@@ -9,7 +9,7 @@ The source-only preview includes original Swift and adapter source, pypdf with i
 - PASS exact file-hash and archive integrity verification, with no PDFs, test outputs, runtime binaries or personal data detected by the implemented scanner. The scanner uses conservative patterns for known secret and path forms. It cannot prove absence of every possible secret.
 - PASS the Task 28 binary inventory was read and rehashed for 510 native files, 20 Python distributions, 129 fonts, 3 OCR models and 55 resource notice hashes. The PDFium asset matched the installed external checkout, and its wrapper/PDFium notices are retained. The external checkout has no root license declaration. It is excluded from the source preview.
 - PASS the earlier source-review scanner's missing alternation between volume paths and private-key markers was repaired. Tests now verify a private key is caught without any directory prefix.
-- NOT RUN full processing/conversion/GUI regression, GitHub-hosted CI, GitHub publication and complete binary corresponding-source qualification. This task changes packaging/publication tooling and documentation only.
+- NOT RUN full processing/conversion/GUI regression and complete binary corresponding-source qualification. [Hosted source checks](https://github.com/birendra-nic/SecurePDF-Mac/actions/workflows/source-checks.yml) report separately. This task changes packaging/publication tooling and documentation only.
 
 ## Remaining review
 

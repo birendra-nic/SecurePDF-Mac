@@ -113,8 +113,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "2ef4369838635575cb13c94925463ffbecad474c3544e698602e3fe03ae58f1c",
-      "bytes": 2576
+      "sha256": "d36b1456901bcf356a082038f75ca6183fe4e4f0d7ee162c3621b611b603d4a9",
+      "bytes": 2549
     },
     {
       "path": "native/macos/Tests/SecurePDFTests/Fixtures/README.md",
@@ -942,9 +942,9 @@
       "bytes": 234
     },
     {
-      "path": ".github/workflow-templates/source-checks.yml",
-      "sha256": "c03e3dba0b85513ad42e994d9e51f8b8fbb1fed6baaef76363217990f5b3427e",
-      "bytes": 569
+      "path": ".github/workflows/source-checks.yml",
+      "sha256": "e7a1e5101b6e17aeb1cb6dac67804ff86148bb68417e51ba4cd51c377c6c8fe1",
+      "bytes": 622
     },
     {
       "path": "docs/open-source/BUILD.md",
@@ -958,18 +958,18 @@
     },
     {
       "path": "docs/open-source/GITHUB_HANDOFF.md",
-      "sha256": "b60d8116910065f5e9dc53b52d0b459c32874f7c4a57e31a484f4ea8c488042d",
-      "bytes": 1517
+      "sha256": "52fd98be36b2460a087de6b26779e41e00513dfd65b0dfc5c44d75849fd1019f",
+      "bytes": 1526
     },
     {
       "path": "docs/open-source/LOCAL_RESULTS.md",
-      "sha256": "9e8d7b147d167238bad05b4fa4e3fc077d42254c4bdd8fc171922b97fdb6ee40",
-      "bytes": 3019
+      "sha256": "c6d45e1620568c21ec36f8ed9ea1fad764b238aee8603079e773f8b2aaabc0ec",
+      "bytes": 3106
     },
     {
       "path": "docs/open-source/READINESS.md",
-      "sha256": "bb1dc91a2ddbe4b193c47470a66844a6c88fffe4dd8fbd111133760de4a264b3",
-      "bytes": 3508
+      "sha256": "315bab18f6e70699ebc6f1715ad37efc1a1089bb923710f152883df78508b176",
+      "bytes": 3522
     },
     {
       "path": "docs/open-source/runtime-versions.txt",
@@ -992,11 +992,10 @@
       "bytes": 1605
     }
   ],
-  "published": false,
+  "published": true,
   "scope": "Source preview. No private PDFs, historical docs, test outputs or binaries.",
   "limitations": [
     "Full development tests and fixtures excluded",
-    "External pdfengine source and bundled runtimes require separate source review",
-    "GitHub workflow supplied as an inactive template because publishing token has no workflow scope"
+    "External pdfengine source and bundled runtimes require separate source review"
   ]
 }

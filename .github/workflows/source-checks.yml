@@ -4,8 +4,10 @@ permissions:
   contents: read
 jobs:
   source:
-    runs-on: macos-14
+    runs-on: macos-latest
     timeout-minutes: 20
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -13,4 +15,4 @@ jobs:
       - name: Packaging and source-safety tests
         run: PYTHONPATH=scripts python3 -B -m unittest discover -s scripts/tests -v
       - name: Native build and runtime-independent test
-        run: swift test --package-path native/macos --filter PublicationSmokeTests
+        run: swift test --package-path native/macos -j 4 --filter PublicationSmokeTests

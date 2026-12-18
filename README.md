@@ -24,6 +24,6 @@ SecurePDF original code uses [AGPL-3.0-or-later](LICENSE). See [scope](NOTICE.md
 
 Use [contribution guidance](CONTRIBUTING.md) and [security reporting guidance](SECURITY.md). Do not upload private documents to issues.
 
-## CI activation
+## Automated source checks
 
-The source-checks workflow is included under .github/workflow-templates because the publishing credential cannot write active workflows. It has not run on GitHub. A maintainer with workflow permission can review it and move it to .github/workflows/source-checks.yml. Local script and native smoke tests were run during preparation.
+GitHub Actions builds the Swift package and runs the publication smoke test and Python packaging tests on macOS. The checks run on pushes and pull requests and can also be started manually. [View workflow runs](https://github.com/birendra-nic/SecurePDF-Mac/actions/workflows/source-checks.yml).

@@ -2,7 +2,7 @@
 
 AGPL-3.0-or-later was explicitly selected by the project owner. The root license is GNU's verbatim version 3 text with the or-later grant declared in NOTICE.md. The owner requested attribution to Birendra Prasad for original code. The connected GitHub account was read-only verified as birendra-nic. Existing third-party terms remain separate.
 
-Prepare a source-only repository first. The generated local preview has no user PDFs, screenshots, recovery data, signed runtime, DMG or historical project reports. Its manifest records exact source bytes. The CI template is read-only and commit-pinned. It is inactive because the publishing credential lacks workflow scope. GitHub-hosted execution has not been tested yet.
+Prepare a source-only repository first. The generated local preview has no user PDFs, screenshots, recovery data, signed runtime, DMG or historical project reports. Its manifest records exact source bytes. The source checks workflow uses read-only permissions and a commit-pinned checkout. [Run results](https://github.com/birendra-nic/SecurePDF-Mac/actions/workflows/source-checks.yml).
 
 ## Gates before first publication
 
